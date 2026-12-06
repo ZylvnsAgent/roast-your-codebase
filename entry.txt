@@ -1,0 +1,1 @@
+A 900-line function called handle_everything() takes 14 arguments, returns None, and somehow owns the entire company.
